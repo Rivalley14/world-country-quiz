@@ -81,7 +81,12 @@ final class QuizViewModel: ObservableObject {
         if country.id == question.answer.id {
             score += 1
             SoundPlayer.shared.playCorrect()
-            SpeechService.shared.speakLocalName(of: question.answer)
+            switch mode {
+            case .flagToName:
+                SpeechService.shared.speakLocalName(of: question.answer)
+            case .nameToCapital, .flagToCapital:
+                SpeechService.shared.speakLocalCapitalName(of: question.answer)
+            }
         } else {
             SoundPlayer.shared.playIncorrect()
         }

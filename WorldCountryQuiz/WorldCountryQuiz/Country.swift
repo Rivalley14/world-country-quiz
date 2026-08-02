@@ -20,6 +20,8 @@ struct Country: Identifiable, Hashable {
     let continent: Continent
     /// 現地の言語での国名表記(音声合成での発音に使用)
     let localName: String
+    /// 現地の言語での首都名表記(音声合成での発音に使用)
+    let capitalLocalName: String
     /// 現地語発音のためのBCP-47言語コード
     let localeCode: String
 }
