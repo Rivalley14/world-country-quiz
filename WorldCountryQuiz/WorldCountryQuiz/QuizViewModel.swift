@@ -4,6 +4,7 @@ import SwiftUI
 enum QuizMode: String, CaseIterable, Identifiable {
     case flagToName = "国旗 → 国名"
     case nameToCapital = "国名 → 首都"
+    case flagToCapital = "国旗 → 首都"
 
     var id: String { rawValue }
 }
@@ -60,14 +61,14 @@ final class QuizViewModel: ObservableObject {
         switch mode {
         case .flagToName:
             return country.nameJa
-        case .nameToCapital:
+        case .nameToCapital, .flagToCapital:
             return country.capitalJa
         }
     }
 
     func promptLabel(for country: Country) -> String {
         switch mode {
-        case .flagToName:
+        case .flagToName, .flagToCapital:
             return country.flag
         case .nameToCapital:
             return "\(country.flag) \(country.nameJa)"
