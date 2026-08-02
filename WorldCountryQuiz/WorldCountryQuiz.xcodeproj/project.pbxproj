@@ -20,6 +20,9 @@
 		3C668EE7F1444EFBA1BC9013 /* SoundPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 978A2813659F43BAAAD199E7 /* SoundPlayer.swift */; };
 		47B0E0E471384F6C9D24CD13 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD02244FC3F488DAECF637D /* SpeechService.swift */; };
 		72ED2D58D0784132BCCEA645 /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34D45FBEF684491F8B4A14A9 /* HelpView.swift */; };
+		F0317A0EDF83491D9CEBA718 /* AdsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D13C0E91FFA49D78D7F1554 /* AdsManager.swift */; };
+		BE288CE638B04445B065DDB3 /* BannerAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB6E8123A2543648309034B /* BannerAdView.swift */; };
+		B343E89E2AAB4BF5ADB7660E /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 18B56264DFE84AA5A544A4A3 /* GoogleMobileAds */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -38,6 +41,8 @@
 		978A2813659F43BAAAD199E7 /* SoundPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPlayer.swift; sourceTree = "<group>"; };
 		DBD02244FC3F488DAECF637D /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
 		34D45FBEF684491F8B4A14A9 /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		6D13C0E91FFA49D78D7F1554 /* AdsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsManager.swift; sourceTree = "<group>"; };
+		5DB6E8123A2543648309034B /* BannerAdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BannerAdView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -45,6 +50,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B343E89E2AAB4BF5ADB7660E /* GoogleMobileAds in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -90,6 +96,8 @@
 				978A2813659F43BAAAD199E7 /* SoundPlayer.swift */,
 				DBD02244FC3F488DAECF637D /* SpeechService.swift */,
 				34D45FBEF684491F8B4A14A9 /* HelpView.swift */,
+				6D13C0E91FFA49D78D7F1554 /* AdsManager.swift */,
+				5DB6E8123A2543648309034B /* BannerAdView.swift */,
 				D60CAB513A78459AA958605F /* Assets.xcassets */,
 				68CB34C2DB584A5B8D35299A /* Preview Content */,
 			);
@@ -112,6 +120,9 @@
 			dependencies = (
 			);
 			name = WorldCountryQuiz;
+			packageProductDependencies = (
+				18B56264DFE84AA5A544A4A3 /* GoogleMobileAds */,
+			);
 			productName = WorldCountryQuiz;
 			productReference = B9F2DB2B656B4E03B1A38C5E /* WorldCountryQuiz.app */;
 			productType = "com.apple.product-type.application";
@@ -140,6 +151,9 @@
 				Base,
 			);
 			mainGroup = 029836D8B09F4085958D44F6;
+			packageReferences = (
+				5EA1D655E9284290B98D5695 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
 			productRefGroup = 1B20CDC350AE4E4EB040E3FE /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -177,6 +191,8 @@
 				3C668EE7F1444EFBA1BC9013 /* SoundPlayer.swift in Sources */,
 				47B0E0E471384F6C9D24CD13 /* SpeechService.swift in Sources */,
 				72ED2D58D0784132BCCEA645 /* HelpView.swift in Sources */,
+				F0317A0EDF83491D9CEBA718 /* AdsManager.swift in Sources */,
+				BE288CE638B04445B065DDB3 /* BannerAdView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -390,6 +406,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5EA1D655E9284290B98D5695 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		18B56264DFE84AA5A544A4A3 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5EA1D655E9284290B98D5695 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4F64015DD4DE4C8DA86D70D5 /* Project object */;
 }

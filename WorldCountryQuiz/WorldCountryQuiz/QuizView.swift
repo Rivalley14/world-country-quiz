@@ -17,6 +17,11 @@ struct QuizView: View {
                     modePicker
                 }
             }
+            .safeAreaInset(edge: .bottom) {
+                if selectedMode == nil {
+                    BannerAdView()
+                }
+            }
             .navigationTitle("クイズ")
         }
     }

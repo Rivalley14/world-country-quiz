@@ -42,6 +42,9 @@ struct StudyListView: View {
                     }
                 }
             }
+            .safeAreaInset(edge: .bottom) {
+                BannerAdView()
+            }
             .navigationTitle("世界の国名")
             .searchable(text: $searchText, prompt: "国名や首都で検索")
             .navigationDestination(for: Country.self) { country in
