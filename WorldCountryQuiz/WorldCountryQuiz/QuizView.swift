@@ -108,6 +108,8 @@ struct QuizView: View {
         } label: {
             Text(viewModel.choiceLabel(choice))
                 .font(.headline)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
                 .frame(maxWidth: .infinity)
                 .padding()
                 .background(background)
