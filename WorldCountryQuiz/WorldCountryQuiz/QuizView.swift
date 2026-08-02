@@ -57,8 +57,10 @@ struct QuizView: View {
             if let question = viewModel.currentQuestion {
                 Text(viewModel.promptLabel(for: question.answer))
                     .font(.system(size: 96))
-                    .minimumScaleFactor(0.4)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.2)
                     .frame(height: 140)
+                    .padding(.horizontal)
 
                 VStack(spacing: 12) {
                     ForEach(question.choices) { choice in
