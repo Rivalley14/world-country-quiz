@@ -1,0 +1,395 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		59ED853883FF4BBFB0F1129D /* WorldCountryQuizApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3633719121E840BF843A4FC6 /* WorldCountryQuizApp.swift */; };
+		D5A3270897E144B696860EE6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 356E6EE565BA4338867D957D /* ContentView.swift */; };
+		7289A3CB001B4CDEA050F3D5 /* Country.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD46C1E2D3344089918F8CF9 /* Country.swift */; };
+		12247DA2387C46F7A7A63F73 /* CountryData.swift in Sources */ = {isa = PBXBuildFile; fileRef = F86C98ABF6FC4E829BC2891E /* CountryData.swift */; };
+		BF962289D5024D0F9B59C423 /* QuizViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BD32E5DC2BA4621AB9769CE /* QuizViewModel.swift */; };
+		72B98910156749829294E6C5 /* StudyListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49171EAF517940F9BB16B6FA /* StudyListView.swift */; };
+		31C98114EF7741788EB46CED /* StudyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA635D25EA58439E8AB2D9E6 /* StudyDetailView.swift */; };
+		6D4C5C52E0A74CEF8641BB68 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A5F3D971F43423B9B19D943 /* QuizView.swift */; };
+		A8392C86B4D04BBD922C400D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D60CAB513A78459AA958605F /* Assets.xcassets */; };
+		3D7A3093EC5A434DB8074C99 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0C813E2871C34AFB8C139FEC /* Preview Assets.xcassets */; };
+		3C668EE7F1444EFBA1BC9013 /* SoundPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 978A2813659F43BAAAD199E7 /* SoundPlayer.swift */; };
+		47B0E0E471384F6C9D24CD13 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD02244FC3F488DAECF637D /* SpeechService.swift */; };
+		72ED2D58D0784132BCCEA645 /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34D45FBEF684491F8B4A14A9 /* HelpView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3633719121E840BF843A4FC6 /* WorldCountryQuizApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldCountryQuizApp.swift; sourceTree = "<group>"; };
+		356E6EE565BA4338867D957D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DD46C1E2D3344089918F8CF9 /* Country.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Country.swift; sourceTree = "<group>"; };
+		F86C98ABF6FC4E829BC2891E /* CountryData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryData.swift; sourceTree = "<group>"; };
+		2BD32E5DC2BA4621AB9769CE /* QuizViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizViewModel.swift; sourceTree = "<group>"; };
+		49171EAF517940F9BB16B6FA /* StudyListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyListView.swift; sourceTree = "<group>"; };
+		EA635D25EA58439E8AB2D9E6 /* StudyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyDetailView.swift; sourceTree = "<group>"; };
+		8A5F3D971F43423B9B19D943 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		FB7FD86D71F04A9384A056A4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D60CAB513A78459AA958605F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0C813E2871C34AFB8C139FEC /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B9F2DB2B656B4E03B1A38C5E /* WorldCountryQuiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WorldCountryQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		978A2813659F43BAAAD199E7 /* SoundPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPlayer.swift; sourceTree = "<group>"; };
+		DBD02244FC3F488DAECF637D /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		34D45FBEF684491F8B4A14A9 /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AE3670D4A1254EA5AD99F592 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1B20CDC350AE4E4EB040E3FE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B9F2DB2B656B4E03B1A38C5E /* WorldCountryQuiz.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		68CB34C2DB584A5B8D35299A /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				0C813E2871C34AFB8C139FEC /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		029836D8B09F4085958D44F6 = {
+			isa = PBXGroup;
+			children = (
+				D4C8C16B05B54056A76FDA6F /* WorldCountryQuiz */,
+				1B20CDC350AE4E4EB040E3FE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D4C8C16B05B54056A76FDA6F /* WorldCountryQuiz */ = {
+			isa = PBXGroup;
+			children = (
+				FB7FD86D71F04A9384A056A4 /* Info.plist */,
+				3633719121E840BF843A4FC6 /* WorldCountryQuizApp.swift */,
+				356E6EE565BA4338867D957D /* ContentView.swift */,
+				DD46C1E2D3344089918F8CF9 /* Country.swift */,
+				F86C98ABF6FC4E829BC2891E /* CountryData.swift */,
+				2BD32E5DC2BA4621AB9769CE /* QuizViewModel.swift */,
+				49171EAF517940F9BB16B6FA /* StudyListView.swift */,
+				EA635D25EA58439E8AB2D9E6 /* StudyDetailView.swift */,
+				8A5F3D971F43423B9B19D943 /* QuizView.swift */,
+				978A2813659F43BAAAD199E7 /* SoundPlayer.swift */,
+				DBD02244FC3F488DAECF637D /* SpeechService.swift */,
+				34D45FBEF684491F8B4A14A9 /* HelpView.swift */,
+				D60CAB513A78459AA958605F /* Assets.xcassets */,
+				68CB34C2DB584A5B8D35299A /* Preview Content */,
+			);
+			path = WorldCountryQuiz;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ADA30B708C4D4EB8A312391B /* WorldCountryQuiz */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CD8BD09993345FA8306BC25 /* Build configuration list for PBXNativeTarget "WorldCountryQuiz" */;
+			buildPhases = (
+				FEBE4B9FBD81452AADECCDF0 /* Sources */,
+				AE3670D4A1254EA5AD99F592 /* Frameworks */,
+				1E4A4F2FAF294F8A860FC413 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WorldCountryQuiz;
+			productName = WorldCountryQuiz;
+			productReference = B9F2DB2B656B4E03B1A38C5E /* WorldCountryQuiz.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4F64015DD4DE4C8DA86D70D5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					ADA30B708C4D4EB8A312391B = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 4B08CD7F571A46DFB0B4D1F7 /* Build configuration list for PBXProject "WorldCountryQuiz" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ja,
+				Base,
+			);
+			mainGroup = 029836D8B09F4085958D44F6;
+			productRefGroup = 1B20CDC350AE4E4EB040E3FE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ADA30B708C4D4EB8A312391B /* WorldCountryQuiz */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1E4A4F2FAF294F8A860FC413 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8392C86B4D04BBD922C400D /* Assets.xcassets in Resources */,
+				3D7A3093EC5A434DB8074C99 /* Preview Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FEBE4B9FBD81452AADECCDF0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59ED853883FF4BBFB0F1129D /* WorldCountryQuizApp.swift in Sources */,
+				D5A3270897E144B696860EE6 /* ContentView.swift in Sources */,
+				7289A3CB001B4CDEA050F3D5 /* Country.swift in Sources */,
+				12247DA2387C46F7A7A63F73 /* CountryData.swift in Sources */,
+				BF962289D5024D0F9B59C423 /* QuizViewModel.swift in Sources */,
+				72B98910156749829294E6C5 /* StudyListView.swift in Sources */,
+				31C98114EF7741788EB46CED /* StudyDetailView.swift in Sources */,
+				6D4C5C52E0A74CEF8641BB68 /* QuizView.swift in Sources */,
+				3C668EE7F1444EFBA1BC9013 /* SoundPlayer.swift in Sources */,
+				47B0E0E471384F6C9D24CD13 /* SpeechService.swift in Sources */,
+				72ED2D58D0784132BCCEA645 /* HelpView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		08ABBCF9CFCF4728A0AC34F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F5859A39C20E4603B46E73BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E8453CEA1B2C47439863FC6C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WorldCountryQuiz/Preview Content\"";
+				DEVELOPMENT_TEAM = UV467N9PQM;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WorldCountryQuiz/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "世界の国名クイズ";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.taniapp.WorldCountryQuiz;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C9F48DC72AC342E080ABF223 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WorldCountryQuiz/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = UV467N9PQM;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WorldCountryQuiz/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "世界の国名クイズ";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.taniapp.WorldCountryQuiz;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "WorldCountryQuiz AppStore";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4B08CD7F571A46DFB0B4D1F7 /* Build configuration list for PBXProject "WorldCountryQuiz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08ABBCF9CFCF4728A0AC34F8 /* Debug */,
+				F5859A39C20E4603B46E73BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2CD8BD09993345FA8306BC25 /* Build configuration list for PBXNativeTarget "WorldCountryQuiz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8453CEA1B2C47439863FC6C /* Debug */,
+				C9F48DC72AC342E080ABF223 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4F64015DD4DE4C8DA86D70D5 /* Project object */;
+}
